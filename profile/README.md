@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://sore-image.vercel.app/brand/sore-brands.svg" alt="Sore Music" width="480" />
+  <img src="https://brandbook.sorebot.xyz/brand/sore-brands.svg" alt="Sore Music" width="480" />
 
   <br />
   <br />
